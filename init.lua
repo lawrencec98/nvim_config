@@ -5,6 +5,10 @@ vim.cmd("set softtabstop=4")
 
 vim.opt.number = true
 vim.opt.relativenumber = true
+vim.opt.autoindent = true
+vim.opt.ignorecase = true
+vim.opt.smartcase = true
+vim.opt.hlsearch = true
 
 vim.g.mapleader = " "
 vim.keymap.set("t", "<Esc><Esc>", [[<C-\><C-n>]], { desc = "Exit terminal mode" })
