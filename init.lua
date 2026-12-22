@@ -33,6 +33,14 @@ require("lazy").setup({
   },
 })
 
+vim.diagnostic.config({
+  virtual_text = true,      -- error message at the end of the line
+  signs = true,             -- icons in the left column
+  underline = true,         -- squiggly/underlined code
+  severity_sort = true,     -- errors above warnings
+  float = { border = "rounded" },
+})
+
 require("config.keymaps")
 
 vim.cmd.colorscheme "gruvbox"

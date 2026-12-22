@@ -22,3 +22,5 @@ vim.api.nvim_create_autocmd("LspAttach", {
     end
   end,
 })
+
+Snacks.toggle.diagnostics():map("<leader>ud")
