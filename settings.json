@@ -1,0 +1,58 @@
+{
+    "remote.SSH.remotePlatform": {
+        "ubuntu-vm": "linux",
+        "lawrence-ubuntu": "linux",
+        "machinelearning-vm": "linux",
+        "Jetson-OVIC": "linux",
+        "jetson-ovic": "linux",
+        "wfh-jetson-ovic": "linux",
+        "rdg-wfh-jetson-ovic": "linux",
+        "skyblazer-vm": "linux",
+        "2404-vm": "linux",
+        "2004-vm": "linux",
+        "192.168.61.55": "linux",
+        "acear-jetson": "linux",
+        "192.168.61.53": "linux",
+        "ovic-linux-pc": "linux",
+        "Jetson-Nano": "linux",
+        "2204-vm": "linux",
+        "ACE-Linux-Laptop": "linux",
+        "ace-x86-laptop": "linux",
+        "192.168.61.59": "linux",
+        "192.168.61.56": "linux",
+        "192.168.61.54": "linux"
+    },
+    "cmake.showOptionsMovedNotification": false,
+    "editor.tokenColorCustomizations": {
+        
+    },
+    "editor.semanticTokenColorCustomizations": {},
+    "workbench.settings.applyToAllProfiles": [
+        "editor.fontFamily"
+    ],
+    "extensions.ignoreRecommendations": true,
+    "editor.renderWhitespace": "none",
+    "explorer.confirmDragAndDrop": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.startupEditor": "none",
+    "editor.minimap.renderCharacters": false,
+    "editor.minimap.maxColumn": 70,
+    "editor.guides.indentation": false,
+    "editor.fontFamily": "JetBrains Mono NL Thin",
+    "terminal.integrated.suggest.enabled": false,
+    "terminal.integrated.initialHint": false,
+    "window.zoomLevel": -1,
+    "animations.Install-Method": "Apc Customize UI++",
+    "workbench.colorTheme": "Gruvbox Dark Soft",
+    "editor.fontLigatures": true,
+    "terminal.integrated.fontFamily": "monospace",
+    "editor.fontSize": 15,
+    "editor.rulers": [
+        100
+    ],
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "C_Cpp.formatting": "clangFormat",
+    "C_Cpp.clang_format_style": "{ BasedOnStyle: LLVM, IndentWidth: 4, TabWidth: 4, UseTab: Never, ColumnLimit: 100, PointerAlignment: Left, DerivePointerAlignment: false, BreakBeforeBraces: Allman }"
+}
