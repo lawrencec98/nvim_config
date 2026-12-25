@@ -1,0 +1,46 @@
+{
+    "remote.SSH.remotePlatform": {},
+    "cmake.showOptionsMovedNotification": false,
+    "editor.tokenColorCustomizations": {},
+    "editor.semanticTokenColorCustomizations": {},
+    "workbench.settings.applyToAllProfiles": [
+        "editor.fontFamily"
+    ],
+    "extensions.ignoreRecommendations": true,
+    "editor.renderWhitespace": "none",
+    "explorer.confirmDragAndDrop": false,
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "workbench.startupEditor": "none",
+    "workbench.colorTheme": "Solarized Light",
+    "editor.minimap.renderCharacters": false,
+    "editor.minimap.maxColumn": 100,
+    "chat.disableAIFeatures": true,
+    "editor.guides.indentation": false,
+    "editor.fontFamily": "JetBrains Mono NL Thin",
+    "terminal.integrated.suggest.enabled": false,
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "editor.fontLigatures": false,
+    "terminal.integrated.fontFamily": "monospace",
+    "C_Cpp.formatting": "clangFormat",
+    "C_Cpp.clang_format_style": "{ BasedOnStyle: LLVM, IndentWidth: 4, TabWidth: 4, UseTab: Never, ColumnLimit: 100, PointerAlignment: Left, DerivePointerAlignment: false, BreakBeforeBraces: Allman, AllowShortFunctionsOnASingleLine: None }",
+    "editor.rulers": [
+        100
+    ],
+    "editor.fontSize": 15,
+    "terminal.integrated.minimumContrastRatio": 1,
+    "workbench.colorCustomizations": {
+        "[Solarized Light]": {
+            "terminal.ansiBrightBlack": "#586e75",
+            "terminal.ansiBrightRed": "#cb4b16",
+            "terminal.ansiBrightGreen": "#859900",
+            "terminal.ansiBrightYellow": "#b58900",
+            "terminal.ansiBrightBlue": "#268bd2",
+            "terminal.ansiBrightMagenta": "#6c71c4",
+            "terminal.ansiBrightCyan": "#2aa198",
+            "terminal.ansiBrightWhite": "#073642"
+        }
+    }
+}
